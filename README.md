@@ -65,3 +65,6 @@ Quick start is above. For a real deployment you'll also need: The details below 
 
 **Why is there no client library in the dependencies?**  
 One is not needed: `cron.create` is a single HTTPS call inside `infrai_client.go`, and `go run .` is the only tooling involved. For a ecommerce dead letter replay example that is the entire dependency story.
+
+**How much of this is reusable?**  
+`infrai_client.go` is the only part worth copying; everything else exists to make the example runnable on its own.
